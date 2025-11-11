@@ -14,4 +14,11 @@ namespace Lab2.Test
             RemainingMinutes = 0;
         }
     }
+    public void AddTime(int minutes)
+        {
+            if (minutes <= 0)
+                throw new ArgumentException("Кількість хвилин повинна бути додатною!");
+            RemainingMinutes += minutes;
+        }
+    }
 }

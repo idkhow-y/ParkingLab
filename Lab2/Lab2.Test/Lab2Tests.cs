@@ -31,4 +31,13 @@ public class Lab2Tests
         // Assert
         Assert.Equal(30, meter.RemainingMinutes);
     }
+    [Fact]
+    public void AddTime_NegativeValue_ShouldThrowException()
+    {
+        // Arrange
+        var meter = new ParkingMeter();
+
+        // Act & Assert
+        Assert.Throws<ArgumentException>(() => meter.AddTime(-15));
+    }
 }
