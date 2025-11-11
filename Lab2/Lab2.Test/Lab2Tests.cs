@@ -1,0 +1,22 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Lab2.Test;
+public class Lab2Tests
+{
+    [Fact]
+    public void NewMeter_ShouldStartWithZeroMinutes()
+    {
+        // Arrange
+        var meter = new ParkingMeter();
+
+        // Act
+        var result = meter.RemainingMinutes;
+
+        // Assert
+        Assert.Equal(0, result);
+    }
+}
