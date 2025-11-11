@@ -19,5 +19,16 @@ public class Lab2Tests
         // Assert
         Assert.Equal(0, result);
     }
+    [Fact]
+    public void AddTime_ShouldIncreaseRemainingMinutes()
+    {
+        // Arrange
+        var meter = new ParkingMeter();
 
+        // Act
+        meter.AddTime(30);
+
+        // Assert
+        Assert.Equal(30, meter.RemainingMinutes);
+    }
 }
