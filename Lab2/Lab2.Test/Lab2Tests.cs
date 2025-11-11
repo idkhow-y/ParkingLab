@@ -53,4 +53,16 @@ public class Lab2Tests
         // Assert
         Assert.Equal(5, meter.RemainingMinutes);
     }
+    [Fact]
+    public void IsExpired_ShouldBeTrue_WhenTimeIsZero()
+    {
+        // Arrange
+        var meter = new ParkingMeter();
+
+        // Act
+        var isExpired = meter.IsExpired;
+
+        // Assert
+        Assert.True(isExpired);
+    }
 }
