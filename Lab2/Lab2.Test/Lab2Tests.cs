@@ -40,4 +40,17 @@ public class Lab2Tests
         // Act & Assert
         Assert.Throws<ArgumentException>(() => meter.AddTime(-15));
     }
+    [Fact]
+    public void Tick_ShouldDecreaseRemainingMinutes()
+    {
+        // Arrange
+        var meter = new ParkingMeter();
+        meter.AddTime(10);
+
+        // Act
+        meter.Tick(5);
+
+        // Assert
+        Assert.Equal(5, meter.RemainingMinutes);
+    }
 }
