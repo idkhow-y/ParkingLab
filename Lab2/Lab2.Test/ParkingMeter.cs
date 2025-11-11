@@ -29,5 +29,6 @@ namespace Lab2.Test
             if (RemainingMinutes < 0)
                 RemainingMinutes = 0;
         }
+        public bool IsExpired => RemainingMinutes <= 0;
     }
 }
