@@ -19,4 +19,5 @@ public class Lab2Tests
         // Assert
         Assert.Equal(0, result);
     }
+
 }
