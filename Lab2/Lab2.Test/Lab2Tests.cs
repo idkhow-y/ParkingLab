@@ -3,8 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
-namespace Lab2.Test;
+using Lab2.Test;   
 public class Lab2Tests
 {
     [Fact]

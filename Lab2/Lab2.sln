@@ -1,9 +1,16 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36603.0 d17.14
+VisualStudioVersion = 17.14.36603.0
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab2.Test", "Lab2.Test\Lab2.Test.csproj", "{FFE547E8-3130-48A5-AAAA-FA80D3315BEF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingMeter.Tests", "Lab2.Test\ParkingMeter.Tests.csproj", "{FFE547E8-3130-48A5-AAAA-FA80D3315BEF}"
+	ProjectSection(ProjectDependencies) = postProject
+		{F8D028A3-4D7C-44B0-838F-6B060C86B753} = {F8D028A3-4D7C-44B0-838F-6B060C86B753}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingMeter", "ParkingMeter\ParkingMeter.csproj", "{F8D028A3-4D7C-44B0-838F-6B060C86B753}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkService", "ParkService\ParkService.csproj", "{D5099139-A139-4CD5-A596-4FE7D6655C6F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +22,14 @@ Global
 		{FFE547E8-3130-48A5-AAAA-FA80D3315BEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FFE547E8-3130-48A5-AAAA-FA80D3315BEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FFE547E8-3130-48A5-AAAA-FA80D3315BEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8D028A3-4D7C-44B0-838F-6B060C86B753}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8D028A3-4D7C-44B0-838F-6B060C86B753}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8D028A3-4D7C-44B0-838F-6B060C86B753}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8D028A3-4D7C-44B0-838F-6B060C86B753}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D5099139-A139-4CD5-A596-4FE7D6655C6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5099139-A139-4CD5-A596-4FE7D6655C6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5099139-A139-4CD5-A596-4FE7D6655C6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5099139-A139-4CD5-A596-4FE7D6655C6F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
